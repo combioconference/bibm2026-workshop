@@ -81,6 +81,11 @@ boundaries of computational biology through innovative tools and integrative ana
 <h1>Invited Speaker</h1>
 <p>TBD</p>
 
+<h1>Zoom Link</h1>
+<p><a href="https://vanderbilt.zoom.us/j/6739637720?pwd=NVR6cW00QnZjcnhqbXRBaXV6V0dLUT09" target="_blank">https://vanderbilt.zoom.us/j/6739637720?pwd=NVR6cW00QnZjcnhqbXRBaXV6V0dLUT09</a><br>
+Meeting ID: 673 963 7720<br>
+Passcode: aRVeV2</p>
+
 <h1>Workshop Schedule</h1>
 <p>TBD</p>
 
