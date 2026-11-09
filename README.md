@@ -90,7 +90,85 @@ Passcode: aRVeV2</p>
 <p><strong>Date:</strong> Wednesday, December 2, 2026<br>
 <strong>Time:</strong> 1:30–5:00 pm (Central Time)<br>
 <strong>Room:</strong> Reverchon B</p>
-<p>The detailed schedule of paper presentations will be posted soon.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Time</th>
+      <th>Paper ID</th>
+      <th>Title</th>
+      <th>Authors</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1:30–1:35 pm</strong></td>
+      <td>—</td>
+      <td><strong>Opening remarks</strong></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><strong>1:35–2:05 pm</strong></td>
+      <td>—</td>
+      <td><strong>Keynote</strong></td>
+      <td>To be announced</td>
+    </tr>
+    <tr>
+      <td><strong>2:05–2:25 pm</strong></td>
+      <td><strong>B858</strong></td>
+      <td>Dynamic Graph Contrastive Learning with Min-Max Mutual Information for Spatial Domain Identification</td>
+      <td>Cui-Na Jiao, Wentao Jiao, Ping Wang, Haishuo Wang, and Daohui Ge</td>
+    </tr>
+    <tr>
+      <td><strong>2:25–2:45 pm</strong></td>
+      <td><strong>B1730</strong></td>
+      <td>SpatialGMC: Graph-Augmented Multi-View Contrastive Learning for Spatial Domain Identification in Spatial Transcriptomics</td>
+      <td>Haoze Li, Yumeng Zhao, Depeng Cao, Zongpei Ma, Bingze Yan, Yutian Wang, and Cunmei Ji</td>
+    </tr>
+    <tr>
+      <td><strong>2:45–3:05 pm</strong></td>
+      <td><strong>B1809</strong></td>
+      <td>A framework based on Multi-view Graph Diffusion and Cluster-aware Contrastive Learning for Spatial Domain Identification</td>
+      <td>Chuiliang Kong, Xiangzhen Kong, Jinxing Liu, Yilei Wang, and Mengxuan Yang</td>
+    </tr>
+    <tr>
+      <td><strong>3:05–3:25 pm</strong></td>
+      <td><strong>B2060</strong></td>
+      <td>PGP-SMO: Position-Guided Graph Pre-training Method for Spatial Domain Identification in Spatial Multi-omics</td>
+      <td>Ping Wang, Haishuo Wang, Feng Li, Yu Feng, Yuzhuo Yuan, and Daohui Ge</td>
+    </tr>
+    <tr>
+      <td><strong>3:25–3:40 pm</strong></td>
+      <td>—</td>
+      <td><strong>Break</strong></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><strong>3:40–4:00 pm</strong></td>
+      <td><strong>B2108</strong></td>
+      <td>stDGA: a Dual-mode Graph Attention-based Imputer for Spatial Single-cell Transcriptomics with Multi-graph Fusion</td>
+      <td>Jiajia Li, Ying Yu, Weining Li, and Jinting Guan</td>
+    </tr>
+    <tr>
+      <td><strong>4:00–4:20 pm</strong></td>
+      <td><strong>B2272</strong></td>
+      <td>ORIGIN-Ax: Origin-Constrained Graph Refinement for Identifiable Latent Axes in Spatial Transcriptomics</td>
+      <td>Xingyi Deng and Jiaxing Chen</td>
+    </tr>
+    <tr>
+      <td><strong>4:20–4:40 pm</strong></td>
+      <td><strong>S36201</strong></td>
+      <td>Complementary Frozen and Dataset-Adaptive Embeddings for Rare-Cell Few-Shot Annotation under Batch and Protocol Shift</td>
+      <td>Arya Ahmadi, Ryan Ni, and Maxwell Duan</td>
+    </tr>
+    <tr>
+      <td><strong>4:40–5:00 pm</strong></td>
+      <td><strong>B2309</strong></td>
+      <td>Benchmarking Pseudobulk Differential Expression Workflows for Longitudinal Single-Cell RNA-seq Treatment Studies</td>
+      <td>Nerea Gondra Zarain, Amaya Zaratiegui Pedrosa, and Jan Christian Refsgaard</td>
+    </tr>
+  </tbody>
+</table>
 
 <h1>Registration</h1>
 <p>At least one author of an accepted paper must register as a full registration for the paper to be included in the conference proceedings.</p>
