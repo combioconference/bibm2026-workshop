@@ -87,7 +87,10 @@ Meeting ID: 673 963 7720<br>
 Passcode: aRVeV2</p>
 
 <h1>Workshop Schedule</h1>
-<p>TBD</p>
+<p><strong>Date:</strong> Wednesday, December 2, 2026<br>
+<strong>Time:</strong> 1:30–5:00 pm (Central Time)<br>
+<strong>Room:</strong> Reverchon B</p>
+<p>The detailed schedule of paper presentations will be posted soon.</p>
 
 <h1>Registration</h1>
 <p>At least one author of an accepted paper must register as a full registration for the paper to be included in the conference proceedings.</p>
