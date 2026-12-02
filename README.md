@@ -78,8 +78,11 @@ boundaries of computational biology through innovative tools and integrative ana
   <li><strong>Yichen Henry Liu</strong>, Department of Computer Science, Vanderbilt University</li>
 </ul>
 
-<h1>Invited Speaker</h1>
-<p>TBD</p>
+<h1>Keynote Speaker</h1>
+<p><strong><a href="https://profiles.utsouthwestern.edu/profile/205711/yuqiu-yang.html" target="_blank">Dr. Yuqiu (Ian) Yang</a></strong><br>
+Assistant Professor, Quantitative Biomedical Research Center, Department of Health Data Science and Biostatistics, Peter O'Donnell Jr. School of Public Health, UT Southwestern Medical Center</p>
+
+<p>Dr. Yang develops Bayesian and deep learning methods for single-cell and spatial omics data. Recent work includes MisTIC, a variational Bayesian model that corrects transcript misassignment in imaging-based spatial transcriptomics without re-segmenting cells; CytoOne, a deep generative model for CyTOF data; Cytomulate (<em>Genome Biology</em>, 2023), a simulator of CyTOF data; and a benchmark of dimension reduction methods for cytometry data (<em>Nature Communications</em>, 2023). Dr. Yang received a Ph.D. in Biostatistics from Southern Methodist University in 2024, advised by Xinlei Wang and Tao Wang, and a master's degree in Statistics from Rice University.</p>
 
 <h1>Zoom Link</h1>
 <p><a href="https://vanderbilt.zoom.us/j/6739637720?pwd=NVR6cW00QnZjcnhqbXRBaXV6V0dLUT09" target="_blank">https://vanderbilt.zoom.us/j/6739637720?pwd=NVR6cW00QnZjcnhqbXRBaXV6V0dLUT09</a><br>
@@ -111,7 +114,7 @@ Passcode: aRVeV2</p>
       <td style="white-space: nowrap;"><strong>1:35–2:05 pm</strong></td>
       <td>—</td>
       <td><strong>Keynote</strong></td>
-      <td>To be announced</td>
+      <td>Dr. Yuqiu Yang (UT Southwestern Medical Center)</td>
     </tr>
     <tr>
       <td style="white-space: nowrap;"><strong>2:05–2:25 pm</strong></td>
