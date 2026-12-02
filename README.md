@@ -135,13 +135,7 @@ Passcode: aRVeV2</p>
       <td>Haoze Li, Yumeng Zhao, Depeng Cao, Zongpei Ma, Bingze Yan, Yutian Wang, and Cunmei Ji</td>
     </tr>
     <tr>
-      <td style="white-space: nowrap;"><strong>3:05–3:25 pm</strong></td>
-      <td><strong>B1809</strong></td>
-      <td>A framework based on Multi-view Graph Diffusion and Cluster-aware Contrastive Learning for Spatial Domain Identification</td>
-      <td>Chuiliang Kong, Xiangzhen Kong, Jinxing Liu, Yilei Wang, and Mengxuan Yang</td>
-    </tr>
-    <tr>
-      <td style="white-space: nowrap;"><strong>3:25–3:40 pm</strong></td>
+      <td style="white-space: nowrap;"><strong>3:05–3:40 pm</strong></td>
       <td>—</td>
       <td><strong>Break</strong></td>
       <td>—</td>
