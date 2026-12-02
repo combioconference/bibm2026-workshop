@@ -82,6 +82,8 @@ boundaries of computational biology through innovative tools and integrative ana
 <p><strong><a href="https://profiles.utsouthwestern.edu/profile/205711/yuqiu-yang.html" target="_blank">Dr. Yuqiu (Ian) Yang</a></strong><br>
 Assistant Professor, Quantitative Biomedical Research Center, Department of Health Data Science and Biostatistics, Peter O'Donnell Jr. School of Public Health, UT Southwestern Medical Center</p>
 
+<p><strong>Talk title:</strong> <em>From molecules to biological insights: reliable inference in imaging based Spatial Transcriptomics</em></p>
+
 <p>Dr. Yang develops Bayesian and deep learning methods for single-cell and spatial omics data. Recent work includes MisTIC, a variational Bayesian model that corrects transcript misassignment in imaging-based spatial transcriptomics without re-segmenting cells; CytoOne, a deep generative model for CyTOF data; Cytomulate (<em>Genome Biology</em>, 2023), a simulator of CyTOF data; and a benchmark of dimension reduction methods for cytometry data (<em>Nature Communications</em>, 2023). Dr. Yang received a Ph.D. in Biostatistics from Southern Methodist University in 2024, advised by Xinlei Wang and Tao Wang, and a master's degree in Statistics from Rice University.</p>
 
 <h1>Zoom Link</h1>
@@ -113,7 +115,7 @@ Passcode: aRVeV2</p>
     <tr>
       <td style="white-space: nowrap;"><strong>1:35–2:05 pm</strong></td>
       <td>—</td>
-      <td><strong>Keynote</strong></td>
+      <td><strong>Keynote:</strong> From molecules to biological insights: reliable inference in imaging based Spatial Transcriptomics</td>
       <td>Dr. Yuqiu Yang (UT Southwestern Medical Center)</td>
     </tr>
     <tr>
