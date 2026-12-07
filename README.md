@@ -86,6 +86,14 @@ Assistant Professor, Quantitative Biomedical Research Center, Department of Heal
 
 <p>Dr. Yang develops Bayesian and deep learning methods for single-cell and spatial omics data. Recent work includes MisTIC, a variational Bayesian model that corrects transcript misassignment in imaging-based spatial transcriptomics without re-segmenting cells; CytoOne, a deep generative model for CyTOF data; Cytomulate (<em>Genome Biology</em>, 2023), a simulator of CyTOF data; and a benchmark of dimension reduction methods for cytometry data (<em>Nature Communications</em>, 2023). Dr. Yang received a Ph.D. in Biostatistics from Southern Methodist University in 2024, advised by Xinlei Wang and Tao Wang, and a master's degree in Statistics from Rice University.</p>
 
+<h1>Slides and Videos</h1>
+<p>The keynote slides and the talk videos shared by presenters are available on Zenodo:<br>
+<a href="https://doi.org/10.5281/zenodo.24953533" target="_blank">https://doi.org/10.5281/zenodo.24953533</a></p>
+<ul>
+  <li><strong>Keynote slides:</strong> Dr. Yuqiu Yang, <em>From molecules to biological insights: reliable inference in imaging based Spatial Transcriptomics</em></li>
+  <li><strong>Talk videos:</strong> B2272 (ORIGIN-Ax), B1730 (SpatialGMC), B2108 (stDGA), S36201 (Rare-Cell Few-Shot Annotation), B2309 (Pseudobulk Differential Expression Benchmark)</li>
+</ul>
+
 <h1>Zoom Link</h1>
 <p><a href="https://vanderbilt.zoom.us/j/6739637720?pwd=NVR6cW00QnZjcnhqbXRBaXV6V0dLUT09" target="_blank">https://vanderbilt.zoom.us/j/6739637720?pwd=NVR6cW00QnZjcnhqbXRBaXV6V0dLUT09</a><br>
 Meeting ID: 673 963 7720<br>
